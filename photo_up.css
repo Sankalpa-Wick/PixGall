@@ -1,0 +1,188 @@
+:root {
+    --gray-color: rgb(211, 211, 211);
+    --frame-color: rgb(143, 143, 143);
+}
+
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-padding-top: 4rem;
+    scroll-behavior: none;
+    text-decoration: none;  
+    font-family:'poppins' , sans-serif; 
+}
+
+
+
+.main{
+    display: flex;
+    align-items: center;
+
+}
+
+/*----------------------------table---------------------------*/
+
+.tab{
+    width: 80px;
+    height: 100vh;
+    text-align: right;
+
+   
+
+
+   
+
+}
+
+.back-butt{
+    margin-top: 50px;
+}
+
+
+.back{
+    width: 35px;
+    height: 35px;
+    
+}
+
+
+
+/*----------------------------face---------------------------*/
+
+.face{
+    width: 100px;
+    height: 100vh;
+    display: flex;
+    flex-grow: 1;
+    align-items: center;
+
+        
+
+}
+
+.photo-up{
+    width: 400px;
+    height: 600px;
+    justify-content: center;
+    text-align: center;
+    margin: 20px;
+    border-radius: 30px;
+    align-items: center;
+    margin-left: 80px;
+
+    background-color: var(--gray-color);
+    
+}
+
+.profile-up{
+    width: 500px;
+    height: 500px;
+    text-align: center;
+    margin: 20px;
+    border-radius: 1000px;
+    align-items: center;
+    margin-left: 80px;
+
+    background-color: var(--gray-color);
+    
+}
+
+.up-butt{
+    margin-top: 250px;
+}
+
+
+label{
+    width: 50px;
+    height: 50px;
+    align-items: center;
+}
+
+
+/*-------------------------------------face data-----------------------------------------------------*/
+
+.photo-data{
+    width: 900px;
+    height: 600px;
+    display: flex;
+    
+
+    
+}
+
+.form-box{
+    align-self: center;
+    margin: 40px;
+}
+
+.title-box  .title{
+    height: 40px;
+    width: 700px;
+    border-radius: 50px;
+    padding: 0 20px ;
+
+    border: 1px solid var(--frame-color);
+}
+
+.tag-box .tag{
+    height: 40px;
+    width: 700px;
+    border-radius: 50px;
+    padding: 0 20px ;
+    
+
+    border: 1px solid var(--frame-color);
+
+}
+
+.des-box .des{
+    height: 100px;
+    width: 700px;
+    border-radius: 20px;
+    padding: 10px 20px ;
+
+    border: 1px solid var(--frame-color);
+
+}
+
+.upload-box .upload-butt{
+    height: 40px;
+    width: 100px;
+    border-radius: 20px;
+    padding: 10px 20px ;
+    border: none;
+    background-color: rgb(57, 97, 69);
+    color: rgb(255, 255, 255);
+    display: flex;
+    justify-self: flex-end;
+    
+
+}
+
+
+.form-text{
+    margin-left: 10px;
+    margin-bottom:-5px ;
+}
+
+
+/* .up-box{
+    display: inline-block;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    cursor: pointer;
+    height: 36px;
+    line-height: 36px;
+    background-color: var(--gray-color);
+
+
+}
+
+.up-box input[type="file"] {
+    display: none;
+} */

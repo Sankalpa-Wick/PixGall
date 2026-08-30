@@ -1,0 +1,104 @@
+body{
+    background-image:url("images/login cover.jpg");
+    background-size:cover;
+    background-repeat: no-repeat;
+    font-family: 'poppins' , sans-serif;
+    
+    
+}
+
+
+
+.main{
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    width: 350px;
+    margin:auto;
+    height: 480px;
+    padding: 30px;
+    border-radius: 70px;
+
+    
+}
+
+img{
+    width: 50px;
+    height: 50px;
+} 
+
+.lType{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 30px;
+    text-align: center;
+}
+
+
+.input-box .input-text{
+    width: 60%;
+    height: 40px;
+    border-radius: 20px;
+    padding: 0 25px;
+    background-color: rgb(225, 225, 225);
+    border: none;
+}
+
+
+.input-box .input-butt{
+    width: 40%;
+    height: 40px;
+    border-radius: 20px;
+    padding: 0 25px;
+    background-color: rgb(57, 97, 69);
+    color: rgb(255, 255, 255);
+    border: none;
+    
+}
+
+.input-box .input-butt-op{
+    width: 40%;
+    height: 40px;
+    border-radius: 20px;
+    padding: 0 25px;
+    background-color: rgb(163, 163, 163);
+    color: rgb(255, 255, 255);
+    border: none;
+    
+}
+
+
+
+h5{
+    color: rgb(75, 75, 75);    
+}
+
+
+
+.input-box .input-check{
+   
+    height: 40px;
+    border-radius: 100px;
+    
+    background-color: rgb(225, 225, 225);
+    border: none;
+    margin-top: 10px;
+    
+    
+    text-align: center;
+}
+
+
+
+.input-check{
+    width:100px;  
+   
+    height: 100%;
+    border-radius: 20px;
+   
+    background-color: rgb(225, 225, 225);
+    border: none;
+    text-align: center;
+
+}
+

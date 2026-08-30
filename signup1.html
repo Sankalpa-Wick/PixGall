@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixGall</title>
+    <link rel="stylesheet" type="text/css" href="index.css">
+    <link rel="icon" type="image/png" href="images/pix.png">
+</head>
+
+<body>
+
+    <br><br><br><br>
+
+    <div class="main">
+        <br><br>
+        <img src="images/pix.png" alt="PixGall Logo">
+        <br><br><br>
+
+        <form action= "signup1.php" method="post">
+            <div class="input-box">
+                <input type="password" id="password" name="password" class="input-text" placeholder="Password" required>
+            </div>
+            <br>
+
+            <div class="input-box">
+                <input type="password" id="confirmPassword" name="confirm_password" class="input-text" placeholder="Confirm Password" required>
+            </div>
+            <div id="message" style="color:red;"></div>
+            <br>
+
+            <script>
+                const pass = document.getElementById("password");
+                const confirm = document.getElementById("confirmPassword");
+                const msg = document.getElementById("message");
+
+                confirm.addEventListener("input", () => {
+                    if (pass.value === confirm.value) {
+                    msg.style.color = "green";
+                    msg.textContent = "Passwords match ";
+                    } else {
+                    msg.style.color = "red";
+                    msg.textContent = "Passwords do not match ";
+                    }
+                });
+            </script>
+
+            <div class="input-box">
+                <input type="text" name="bio" class="input-text" placeholder="Bio">
+            </div>
+            <br>
+
+            <div class="input-box">
+                <input type="date" name="dob" class="input-text" placeholder="Date of Birth">
+            </div>
+            <br>
+
+            <div class="input-box">
+                <input type="submit" value="Next" class="input-butt">
+            </div>
+        </form>
+    </div>
+    
+</body>
+</html>

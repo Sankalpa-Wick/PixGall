@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    #fileInput {
+      display: none;
+    }
+
+    #imageLabel {
+      cursor: pointer;
+    }
+
+    #imageLabel img {
+      width: 200px;
+      height: auto;
+      border: 2px solid #ccc;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hidden file input -->
+  <input type="file" id="fileInput" />
+
+  <!-- Label acts as the upload button -->
+  <label for="fileInput" id="imageLabel">
+    <img src="images/upload.png" alt="Upload Button" />
+  </label>
+
+
+  <?php
+  session_start();
+  if (!isset($_SESSION['u_id'])) {
+      header("Location: test.html");
+      exit();
+  }
+  ?>
+
+</body>
+</html>

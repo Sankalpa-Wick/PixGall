@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixGall</title>
+    <link rel="stylesheet" type="text/css" href="profile-up.css">
+    <link rel="icon" type="image/png" href="images/pix.png">
+    <style>
+    #fileInput {
+      display: none;
+    }
+
+    #imageLabel {
+      cursor: pointer;
+    }
+
+    #imageLabel img {
+      width: 75px;
+      height: auto;
+      border: 2px solid #ccc;
+      border-radius: 8px;
+    }
+    #previewImage {
+            width: 100%;
+            height: 100%;
+            aspect-ratio: 1/1;
+            object-fit: cover;
+            border-radius: 1000px;
+    }
+
+    .up-butt {
+        position: absolute;
+        bottom: 180px;
+        right: 200px;
+    }
+    .image-preview {
+            position: relative;
+            
+        }
+   
+  </style>
+</head>
+<body>
+    <div class="main">
+
+<!----------------------------------tab------------------------------- -->
+
+        <div class="tab">
+            <a href="profile.php"><div class="back-butt"><img src="images/back.png" class="back"></div></a>
+
+        </div>
+
+<!----------------------------------face------------------------------- -->
+
+        <div class="face">
+
+
+            <div class="profile-up"><!--photo up------- -->
+                <form action="Profile_update.php" method="post" enctype="multipart/form-data">
+                    <!-- Hidden file input -->
+                    <input type="file" name="image" accept="image/jpeg" id="fileInput" />
+                    
+                    
+                
+
+                    <!-- Image preview -->
+                    <div class="image-preview">
+                        <img id="previewImage" src="#"  >
+                        <!-- Label acts as the upload button -->
+                      <div class="up-butt">
+                        <label for="fileInput" id="imageLabel" class="up">
+                            <img src="images/up.png" alt="Upload Button" />
+                        </label>
+                      </div>
+                    </div>
+            </div>
+
+
+
+
+            <div class="photo-data"><!--photo data------- -->
+                <div class="form-box">
+                    
+
+                        <div class="form-text"><label>User Name</label></div>
+                        <br>
+                        <div class="name-box"><input type="text" placeholder="" class="name" name="name"></div>
+                        <br><br>
+                        <div class="form-text"><label>Bio</label></div>
+                        <br>
+                        <div class="bio-box"><input type="text" placeholder="" class="bio" name="bio"></div>
+                        <br><br>
+                        <div class="form-text"><label>Date of Birth</label></div>
+                        <br>
+                        <div class="db-box"><input type="date" placeholder="" class="db" name="dob"></div>
+                        <br><br><br>
+                        <div class="upload-box"><input type="submit" value="Update" class="upload-butt"></div>
+
+
+                    </form>
+
+                </div>
+                
+            </div>
+
+        </div>
+    </div>
+
+
+<script>
+// Image preview logic
+const fileInput = document.getElementById('fileInput');
+const previewImage = document.getElementById('previewImage');
+fileInput.addEventListener('change', function(event) {
+    const file = event.target.files[0];
+    if (file) {
+        const reader = new FileReader();
+        reader.onload = function(e) {
+            previewImage.src = e.target.result;
+        };
+        reader.readAsDataURL(file);
+    } else {
+        previewImage.src = 'images/up.png';
+    }
+});
+</script>
+</body>
+</html>
